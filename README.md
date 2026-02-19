@@ -1,74 +1,24 @@
 🏥 Delhi Waterborne Outbreak Prediction System
-🚨 AI-Powered 48-Hour Early Warning Dashboard
+🚨 AI-Based 48-Hour Early Warning Dashboard
 🌍 Overview
 
-The Delhi Waterborne Outbreak Prediction System is a zone-based AI monitoring platform that predicts potential disease outbreaks 48 hours in advance using water quality surveillance data.
+An AI-powered zone-based monitoring system that predicts potential disease outbreaks 48 hours in advance using Delhi water quality surveillance data.
 
-Built for a Round-2 Hackathon, this system combines:
+The system transforms environmental signals into actionable public health intelligence.
 
-📊 Advanced Data Analysis
+🔥 Key Capabilities
 
-🤖 Machine Learning Prediction
+📊 Zone Comparison Charts
 
-🗺 Zone-Based Risk Mapping
+📈 Forecast Trend Visualization
 
-📈 Interactive Command-Center Dashboard
-
-to provide a real-time public health intelligence system.
-
-🎯 Why This Project Matters
-
-Waterborne diseases are strongly influenced by:
-
-Contaminated water supply
-
-Seasonal rainfall fluctuations
-
-Sudden changes in pH & turbidity
-
-Early detection allows:
-
-⚡ Faster intervention
-
-🏥 Reduced hospital overload
-
-📍 Targeted zone-based action
-
-📢 Proactive outbreak prevention
-
-This system transforms water monitoring into actionable outbreak intelligence.
-
-🔥 Key Features
-🔮 48-Hour Case Forecast
-
-Predicts expected disease cases for each Delhi zone.
-
-📊 Outbreak Probability Score
-
-Calculates outbreak likelihood (0–100%).
+🎯 Outbreak Probability Indicators
 
 🚦 Automated Risk Classification
 
-🟢 GREEN → Low Risk
+🗺 Interactive Delhi Risk Map
 
-🟠 ORANGE → Medium Risk
-
-🔴 RED → High Risk
-
-🗺 Interactive Zone Map
-
-Color-coded Delhi map with real-time risk visualization.
-
-📈 AI Dashboard Analytics
-
-Global KPIs
-
-Zone comparison charts
-
-Forecast trend visualization
-
-Probability indicators
-
+🧠 System Flow
 Frontend Dashboard
         ↓
 Flask Backend API
@@ -107,13 +57,13 @@ Example API Response:
   "zone_category": "RED"
 }
 
-🚦 Risk Logic
-Probability	Risk Level	Zone
+🚦 Risk Classification Logic
+Probability	Risk Level	Zone Category
 < 30%	LOW	🟢 GREEN
 30–60%	MEDIUM	🟠 ORANGE
 > 60%	HIGH	🔴 RED
 🛠 Tech Stack
-🖥 Backend
+Backend
 
 Python
 
@@ -123,7 +73,7 @@ Pandas
 
 Scikit-learn
 
-🎨 Frontend
+Frontend
 
 HTML
 
@@ -135,39 +85,32 @@ Chart.js
 
 Leaflet.js
 
-🚀 How To Run
-1️⃣ Install Dependencies
+🚀 How to Run
+
+Install dependencies:
+
 pip install -r backend/requirements.txt
 
-2️⃣ Start Backend
+
+Run backend:
+
 cd backend
 python app.py
 
-3️⃣ Open Dashboard
 
-Open:
+Open frontend:
 
 frontend/index.html
 
 
-in your browser.
+Now this will:
 
-📈 Future Enhancements
+Render clean code blocks
 
-Real-time IoT water sensor integration
+Properly align folder structure
 
-Cloud deployment (AWS / Azure)
+Show tables correctly
 
-SMS alert system
+Improve readability
 
-LSTM / Prophet time-series models
-
-Hospital data integration
-
-🏆 Hackathon Impact
-
-✔ AI-driven outbreak intelligence
-✔ Zone-level public health monitoring
-✔ 48-hour proactive detection
-✔ Clean full-stack architecture
-✔ Real-world deployment potential
+Look professional on GitHub
