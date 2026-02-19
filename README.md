@@ -103,14 +103,4 @@ Open frontend:
 frontend/index.html
 
 
-Now this will:
 
-Render clean code blocks
-
-Properly align folder structure
-
-Show tables correctly
-
-Improve readability
-
-Look professional on GitHub
