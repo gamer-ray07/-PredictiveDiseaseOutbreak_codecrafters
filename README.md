@@ -1,169 +1,120 @@
-🏥 Predictive Waterborne Disease Outbreak Dashboard
-Delhi Zone-Based 48-Hour Early Warning System
+🏥 Delhi Waterborne Outbreak Prediction System
+🚨 48-Hour Early Warning AI Dashboard
+🌍 Overview
 
-📌 Overview
+The Delhi Waterborne Outbreak Prediction System is a zone-based AI-powered monitoring dashboard that predicts potential disease outbreaks 48 hours in advance using water quality surveillance data.
 
-The Predictive Waterborne Disease Outbreak Dashboard is a zone-based AI monitoring system designed to forecast potential disease outbreaks across Delhi 48 hours in advance using water quality surveillance data.
+Built for a Round-2 Hackathon, this system combines:
 
-The system analyzes water parameters such as pH, turbidity, contamination indicators, and environmental factors to:
+📊 Data Analysis
 
-Predict expected cases in the next 48 hours
+🤖 Machine Learning
 
-Calculate outbreak probability
+🗺 Zone-Based Risk Mapping
 
-Assign risk levels
+📈 Interactive Dashboard Visualization
 
-Categorize Delhi zones into GREEN / ORANGE / RED
+to provide a real-time decision-support system for public health authorities.
 
-Provide an interactive command-center style dashboard
+🎯 Why This Matters
 
-This project was built as part of a Round-2 Hackathon challenge with a focus on:
+Waterborne diseases are strongly linked to:
 
-Larger dataset
+Contaminated water supply
 
-Improved EDA
+Seasonal rainfall patterns
 
-Zone-based categorisation
+Changes in pH & turbidity levels
 
-Professional full-stack architecture
+By detecting early signals in water quality data, this system helps:
 
-🎯 Problem Statement
+⚡ Prevent large-scale outbreaks
 
-Waterborne diseases are strongly correlated with water contamination and environmental conditions.
+🏥 Reduce hospital burden
 
-Early detection of outbreak probability enables:
+📍 Identify high-risk zones early
 
-Faster public health intervention
+📢 Enable proactive intervention
 
-Reduced hospital burden
+🧠 Core Features
+🔮 48-Hour Prediction
 
-Better resource allocation
+Predicts expected disease cases 48 hours ahead for each Delhi zone.
 
-Prevention of large-scale spread
+📊 Outbreak Probability
 
-This system provides a proactive AI-based early warning mechanism for decision-makers.
+Calculates the probability of outbreak (0–100%).
 
-🧠 System Architecture
+🚦 Risk Classification
 
+Automatically assigns:
+
+🟢 GREEN (Low Risk)
+
+🟠 ORANGE (Medium Risk)
+
+🔴 RED (High Risk)
+
+🗺 Zone-Based Mapping
+
+Interactive Delhi map with real-time risk visualization.
+
+📈 Visual Analytics Dashboard
+
+Global KPIs
+
+Zone comparison charts
+
+Probability progress indicators
+
+Historical vs Forecast trends
+
+🏗 System Architecture
 Frontend Dashboard
-⬇
+        ↓
 Flask Backend API
-⬇
-ML Model (model.py)
-⬇
+        ↓
+ML Prediction Engine (model.py)
+        ↓
 Delhi Water Dataset (delhi_water_data.xlsx)
 
 📂 Project Structure
-
 disease-outbreak-dashboard/
 │
 ├── backend/
-│ ├── app.py # Flask API server
-│ ├── model.py # Prediction logic
-│ ├── utils.py # Zone aggregation & risk logic
-│ ├── data/
-│ │ └── delhi_water_data.xlsx
-│ └── requirements.txt
+│   ├── app.py              # Flask API
+│   ├── model.py            # Prediction logic
+│   ├── utils.py            # Zone & risk processing
+│   ├── data/
+│   │   └── delhi_water_data.xlsx
+│   └── requirements.txt
 │
 ├── frontend/
-│ ├── index.html # Dashboard layout
-│ ├── style.css # UI styling
-│ ├── script.js # API fetch + Charts + Map logic
+│   ├── index.html          # Dashboard UI
+│   ├── style.css           # Modern styling
+│   ├── script.js           # Charts + Map logic
 │
 └── README.md
 
-🔍 Dataset
+📊 Model Output Format
 
-We use:
+Each zone returns:
 
-backend/data/delhi_water_data.xlsx
+{
+  "zone": "South Delhi",
+  "predicted_cases_48h": 210,
+  "outbreak_probability": 0.82,
+  "risk_level": "HIGH",
+  "zone_category": "RED"
+}
 
-The dataset contains:
-
-Date
-
-Zone
-
-Water quality parameters (pH, turbidity, dissolved oxygen, etc.)
-
-Contamination indicators
-
-The data is aggregated zone-wise before prediction.
-
-🤖 Model Output
-
-For each zone, the system predicts:
-
-zone
-
-predicted_cases_48h
-
-outbreak_probability
-
-risk_level
-
-zone_category
-
-Risk Classification Logic
-
-LOW → probability < 0.30 → GREEN
-
-MEDIUM → 0.30 to 0.60 → ORANGE
-
-HIGH → > 0.60 → RED
-
-🌐 API Endpoint
-
-GET /predict-zones
-
-Returns zone-wise outbreak predictions in JSON format.
-
-📊 Dashboard Features
-1️⃣ Global KPIs
-
-Total Predicted Cases
-
-Zones in High Risk
-
-Average Outbreak Probability
-
-Most Critical Zone
-
-2️⃣ Zone Summary Cards
-
-Predicted cases (48h)
-
-Outbreak probability (%)
-
-Risk badge
-
-Color-coded category
-
-3️⃣ Delhi Risk Map
-
-Interactive Leaflet map
-
-Pulsating high-risk zones
-
-Color-coded visualization
-
-4️⃣ Charts
-
-Predicted Cases Comparison (Bar Chart)
-
-Historical vs 48h Forecast (Line Chart)
-
-Outbreak Probability Progress Indicators
-
-5️⃣ Model Insights
-
-Key analytical observations
-
-Zone-level risk analysis
-
+Risk Logic
+Probability	Risk Level	Zone Category
+< 30%	LOW	🟢 GREEN
+30–60%	MEDIUM	🟠 ORANGE
+> 60%	HIGH	🔴 RED
 🛠 Tech Stack
-
-Backend:
+Backend
 
 Python
 
@@ -173,7 +124,7 @@ Pandas
 
 Scikit-learn
 
-Frontend:
+Frontend
 
 HTML
 
@@ -185,43 +136,28 @@ Chart.js
 
 Leaflet.js
 
-🚀 How to Run
-
-1️⃣ Install Dependencies
-
+🚀 Running the Project
+Install Dependencies
 pip install -r backend/requirements.txt
 
-2️⃣ Run Backend
-
+Start Backend
 cd backend
 python app.py
 
-3️⃣ Open Frontend
+Open Dashboard
 
-Open frontend/index.html in your browser.
+Open:
 
-📈 Future Improvements
+frontend/index.html
 
-Real-time IoT water sensor integration
+📈 Future Enhancements
 
-Cloud deployment (AWS / Azure)
+Real-time IoT sensor integration
+
+Cloud deployment
 
 SMS alert system for authorities
 
 Advanced time-series models (LSTM / Prophet)
 
-Integration with hospital admission records
-
-District-level micro prediction
-
-🏆 Hackathon Value Proposition
-
-Zone-based public health intelligence
-
-48-hour early outbreak detection
-
-Decision-support dashboard for authorities
-
-Scalable and deployable architecture
-
-Real-world implementation potential
+Integration with hospital admission data
