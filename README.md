@@ -1,75 +1,74 @@
 🏥 Delhi Waterborne Outbreak Prediction System
-🚨 48-Hour Early Warning AI Dashboard
+🚨 AI-Powered 48-Hour Early Warning Dashboard
 🌍 Overview
 
-The Delhi Waterborne Outbreak Prediction System is a zone-based AI-powered monitoring dashboard that predicts potential disease outbreaks 48 hours in advance using water quality surveillance data.
+The Delhi Waterborne Outbreak Prediction System is a zone-based AI monitoring platform that predicts potential disease outbreaks 48 hours in advance using water quality surveillance data.
 
 Built for a Round-2 Hackathon, this system combines:
 
-📊 Data Analysis
+📊 Advanced Data Analysis
 
-🤖 Machine Learning
+🤖 Machine Learning Prediction
 
 🗺 Zone-Based Risk Mapping
 
-📈 Interactive Dashboard Visualization
+📈 Interactive Command-Center Dashboard
 
-to provide a real-time decision-support system for public health authorities.
+to provide a real-time public health intelligence system.
 
-🎯 Why This Matters
+🎯 Why This Project Matters
 
-Waterborne diseases are strongly linked to:
+Waterborne diseases are strongly influenced by:
 
 Contaminated water supply
 
-Seasonal rainfall patterns
+Seasonal rainfall fluctuations
 
-Changes in pH & turbidity levels
+Sudden changes in pH & turbidity
 
-By detecting early signals in water quality data, this system helps:
+Early detection allows:
 
-⚡ Prevent large-scale outbreaks
+⚡ Faster intervention
 
-🏥 Reduce hospital burden
+🏥 Reduced hospital overload
 
-📍 Identify high-risk zones early
+📍 Targeted zone-based action
 
-📢 Enable proactive intervention
+📢 Proactive outbreak prevention
 
-🧠 Core Features
-🔮 48-Hour Prediction
+This system transforms water monitoring into actionable outbreak intelligence.
 
-Predicts expected disease cases 48 hours ahead for each Delhi zone.
+🔥 Key Features
+🔮 48-Hour Case Forecast
 
-📊 Outbreak Probability
+Predicts expected disease cases for each Delhi zone.
 
-Calculates the probability of outbreak (0–100%).
+📊 Outbreak Probability Score
 
-🚦 Risk Classification
+Calculates outbreak likelihood (0–100%).
 
-Automatically assigns:
+🚦 Automated Risk Classification
 
-🟢 GREEN (Low Risk)
+🟢 GREEN → Low Risk
 
-🟠 ORANGE (Medium Risk)
+🟠 ORANGE → Medium Risk
 
-🔴 RED (High Risk)
+🔴 RED → High Risk
 
-🗺 Zone-Based Mapping
+🗺 Interactive Zone Map
 
-Interactive Delhi map with real-time risk visualization.
+Color-coded Delhi map with real-time risk visualization.
 
-📈 Visual Analytics Dashboard
+📈 AI Dashboard Analytics
 
 Global KPIs
 
 Zone comparison charts
 
-Probability progress indicators
+Forecast trend visualization
 
-Historical vs Forecast trends
+Probability indicators
 
-🏗 System Architecture
 Frontend Dashboard
         ↓
 Flask Backend API
@@ -82,23 +81,23 @@ Delhi Water Dataset (delhi_water_data.xlsx)
 disease-outbreak-dashboard/
 │
 ├── backend/
-│   ├── app.py              # Flask API
-│   ├── model.py            # Prediction logic
-│   ├── utils.py            # Zone & risk processing
+│   ├── app.py
+│   ├── model.py
+│   ├── utils.py
 │   ├── data/
 │   │   └── delhi_water_data.xlsx
 │   └── requirements.txt
 │
 ├── frontend/
-│   ├── index.html          # Dashboard UI
-│   ├── style.css           # Modern styling
-│   ├── script.js           # Charts + Map logic
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
 │
 └── README.md
 
-📊 Model Output Format
+📊 Prediction Output Format
 
-Each zone returns:
+Example API Response:
 
 {
   "zone": "South Delhi",
@@ -108,13 +107,13 @@ Each zone returns:
   "zone_category": "RED"
 }
 
-Risk Logic
-Probability	Risk Level	Zone Category
+🚦 Risk Logic
+Probability	Risk Level	Zone
 < 30%	LOW	🟢 GREEN
 30–60%	MEDIUM	🟠 ORANGE
 > 60%	HIGH	🔴 RED
 🛠 Tech Stack
-Backend
+🖥 Backend
 
 Python
 
@@ -124,7 +123,7 @@ Pandas
 
 Scikit-learn
 
-Frontend
+🎨 Frontend
 
 HTML
 
@@ -136,28 +135,39 @@ Chart.js
 
 Leaflet.js
 
-🚀 Running the Project
-Install Dependencies
+🚀 How To Run
+1️⃣ Install Dependencies
 pip install -r backend/requirements.txt
 
-Start Backend
+2️⃣ Start Backend
 cd backend
 python app.py
 
-Open Dashboard
+3️⃣ Open Dashboard
 
 Open:
 
 frontend/index.html
 
+
+in your browser.
+
 📈 Future Enhancements
 
-Real-time IoT sensor integration
+Real-time IoT water sensor integration
 
-Cloud deployment
+Cloud deployment (AWS / Azure)
 
-SMS alert system for authorities
+SMS alert system
 
-Advanced time-series models (LSTM / Prophet)
+LSTM / Prophet time-series models
 
-Integration with hospital admission data
+Hospital data integration
+
+🏆 Hackathon Impact
+
+✔ AI-driven outbreak intelligence
+✔ Zone-level public health monitoring
+✔ 48-hour proactive detection
+✔ Clean full-stack architecture
+✔ Real-world deployment potential
